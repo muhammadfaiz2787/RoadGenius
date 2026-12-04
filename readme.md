@@ -7,7 +7,7 @@
 
 **RoadGenius 3.0** is an AI-powered traffic problem solver and road design optimizer that brings **Eclipse SUMO**-grade microscopic multimodal traffic simulation into an intuitive, zero-install 3D/2D browser studio.
 
-**Live App:** [[https://muhammadfaiz2787.github.io/RoadGenius/](https://www.google.com/search?q=https://muhammadfaiz2787.github.io/RoadGenius/)](https://muhammadfaiz2787.github.io/RoadGenius/)
+**Live App:** (https://www.google.com/search?q=https://muhammadfaiz2787.github.io/RoadGenius/)](https://muhammadfaiz2787.github.io/RoadGenius/)
 
 ---
 
@@ -60,7 +60,7 @@ Urban traffic congestion wastes billions of commuter hours and drives up transpo
 
 ### Option 1: Open Online (Recommended)
 Visit the live deployment directly in any modern browser:
-**[[https://muhammadfaiz2787.github.io/RoadGenius/](https://www.google.com/search?q=https://muhammadfaiz2787.github.io/RoadGenius/)](https://muhammadfaiz2787.github.io/RoadGenius/)**
+**(https://muhammadfaiz2787.github.io/RoadGenius/)**
 
 ### Option 2: Run Locally
 No build step or server installation is required:
