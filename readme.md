@@ -1,6 +1,6 @@
 # RoadGenius 3.0 — AI Traffic Problem Solver & Road Design Optimizer
 
-[Live Demo](https://www.google.com/search?q=https://muhammadfaiz2787.github.io/RoadGenius/)
+[Live Demo](https://muhammadfaiz2787.github.io/RoadGenius/)
 [License: MIT](https://www.google.com/search?q=LICENSE)
 [](https://threejs.org/)
 [](https://eclipse.dev/sumo/)
